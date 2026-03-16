@@ -1,0 +1,96 @@
+.home-wrapper {
+  margin: 0;
+  padding-top: 2rem;
+  background: none;
+  min-height: 100vh;
+}
+
+.hero-section {
+  text-align: center;
+}
+
+.hero-section h2 {
+  color: #111;
+  margin: 0 auto 3rem;
+  font-size: 2.5rem;
+}
+
+.hero-section p {
+  font-size: 1.1rem;
+  color: #444;
+  margin: 0 auto 2rem;
+}
+
+.cta-button {
+  background-color: #4a90e2;
+  color: white;
+  font-size: 1rem;
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+  background-color: #357ab8;
+}
+
+.steps-section {
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.steps-section h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #222;
+}
+
+.steps-container {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.step-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  width: 250px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.step-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.step-card p {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 1rem;
+}
+
+.step-card img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  height: 140px;
+  object-fit: cover;
+}
+
+.step-card:hover {
+  transform: translateY(-4px);
+}
+
+
+.home-footer {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #777;
+  margin-top: 4rem;
+}
